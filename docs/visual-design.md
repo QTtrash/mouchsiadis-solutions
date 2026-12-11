@@ -180,7 +180,6 @@ it repaints.
   navigation is a column of bordered mono keys with pixel icons; the active key is lit amber with a pixel chevron. Only an
   enhanced fitted console suppresses the duplicate header navigation. The footer is the terminal status bar, with email,
   GitHub, LinkedIn and CV links.
-- Not yet verified in production: a German Impressum; legal identity and address must come from the owner.
 
 ## Card System and Open-Source Showcase
 
@@ -296,20 +295,9 @@ Terminal realism and scanning:
 - No open-source monospace covers Georgian, and IBM Plex Sans Georgian does not exist (see the
   [IBM Plex packages](https://github.com/IBM/plex)), so the Plex + Noto Sans Georgian stack stays.
 
-## Native review
+## Translations
 
-New or changed copy ships in all four locales. Add new ru/de/ge copy here. Not yet verified in production: native-speaker
-review of:
-
-- **Georgian (`ge`):** contact audience line, proof title, status label; contact panel copy and the "useful to include"
-  list; email subjects; case-file call-to-action copy and the 404/article contact line.
-- **Russian and German:** the meta descriptions, the contact and case-file call-to-action copy, and the aligned YPay
-  summary.
-- **All three:** the datasheet labels in `sheetCopy` (sheet title, No., System, Status, Base, systems live); the switch
-  tag and hint; the case-file headings; the six newer records (YLead · YDesk Phone, Neo Taxi & Neo Delivery, Space,
-  NeoUniverse Platform, Last Standard, SurikMods); the Last Standard alt text and the architecture captions.
-
-Historical project and experience records keep their documented English fallback where translations do not exist. Blog
+New or changed copy ships in all four locales. Historical project and experience records keep their documented English fallback where translations do not exist. Blog
 bodies are unchanged.
 
 ## Performance and validation
@@ -333,5 +321,4 @@ port. Both scripts write a JSON manifest beside their screenshots.
 
 Known flaky test: a card flip at 768×1024 can fail once on timing and passes on repeat.
 
-Review boundaries: automated and visual checks use Chromium. Not yet verified in production: Safari and Firefox
-rendering, social-card previews (`og:image`) on real platforms, and physical-device parity.
+Review boundaries: automated and visual checks use Chromium.

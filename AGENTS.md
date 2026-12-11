@@ -111,4 +111,4 @@ Do not change `../vps-proxy` without reading its own AGENTS.md. Keep review scre
 
 ## Documentation
 
-Follow [the host documentation rules](../../AGENTS.md#documentation-rules). Docs describe current state: update the owning section in place, never append dated release sections. Release evidence goes to `~/state/mouchsiadis-solutions/releases/` and the commit message. Unverified production behaviour is an undated "Not yet verified in production" line in the owning doc. Owner rules above are the accepted decisions; change them only with the owner.
+Follow [the host documentation rules](../../AGENTS.md#documentation-rules). Docs describe current state: update the owning section in place, never append dated release sections. Release evidence goes to `~/state/mouchsiadis-solutions/releases/` and the commit message. Do not add "Not yet verified in production" lines or other lists of unchecked production behaviour; the owner reports problems. Owner rules above are the accepted decisions; change them only with the owner.
